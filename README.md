@@ -20,7 +20,7 @@ The project follows a layered architecture to ensure separation of concerns:
 * **Adapter** → Connects data with RecyclerView (UI)
 * **MainActivity** → Main controller of the app
 
-## 🛠️ Technologies used
+## Technologies used
 
 * Java
 * Android SDK
@@ -28,7 +28,7 @@ The project follows a layered architecture to ensure separation of concerns:
 * RecyclerView
 * XML (layouts)
 
-## 📱 How it works
+## How it works
 
 1. The user enters a task in the form
 2. The input is validated
@@ -36,7 +36,7 @@ The project follows a layered architecture to ensure separation of concerns:
 4. The list is updated on screen
 5. Tasks can be deleted using a button
 
-## 🧠 Concepts applied
+## Concepts applied
 
 * Layered architecture
 * CRUD operations with SQLite
